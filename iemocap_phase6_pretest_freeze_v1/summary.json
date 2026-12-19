@@ -1,0 +1,28 @@
+{
+  "status": "pretest_checkpoint_freeze_passed",
+  "selected_checkpoints": 15,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "folds": 5,
+  "population": 5523,
+  "validation_ensemble": {
+    "WA": 0.7352887923230128,
+    "UAR": 0.7516159111709625,
+    "macro_F1": 0.7415192873901231,
+    "NLL": 0.7680200934410095,
+    "predictions_sha256": "7952bf50689286ad53009afb34cb9f72a6d52342d8e3bdb8cfd533c2d98e4cf1"
+  },
+  "checkpoint_hashes_match": true,
+  "prediction_hashes_match": true,
+  "split_and_ID_checks_passed": true,
+  "normalization_and_source_freeze_passed": true,
+  "outer_test_media_loaded": false,
+  "outer_test_prediction_values_read": false,
+  "outer_test_inference_performed": false,
+  "pretest_lock_manifest": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_pretest_freeze_v1/pretest_lock_manifest.json",
+  "pretest_lock_manifest_sha256": "304c197d9f8abed1492f8a6afc6f320bc6b48ddc1c79a4475d232ac14bd53219",
+  "next_step": "Build and inspect a hash-bound one-time outer-test evaluator; run it once only after evaluator preflight passes."
+}

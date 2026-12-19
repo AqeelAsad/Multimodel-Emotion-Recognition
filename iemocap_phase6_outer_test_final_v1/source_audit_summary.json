@@ -1,0 +1,20 @@
+{
+  "status": "one_time_outer_test_evaluator_source_audit_passed",
+  "dataset": "IEMOCAP",
+  "evaluator_spec_sha256": "7de30e3b12b975da1a5a1ee95f60dbffdb3090cfd523ccdc9e2738cc256b4ef8",
+  "run_once_sha256": "dff332501c15e9c256c1192f5cbb9c4a974e717ccee75d64b42c9fc8b3b6618c",
+  "locked_records": 15,
+  "training_or_optimizer_calls_found": false,
+  "torch_no_grad_verified": true,
+  "atomic_one_time_start_guard_verified": true,
+  "completed_run_guard_verified": true,
+  "fixed_equal_probability_three_seed_ensemble_verified": true,
+  "test_tuning_permitted": false,
+  "model_forward_performed": false,
+  "outer_test_feature_values_read": false,
+  "outer_test_probabilities_created": false,
+  "outer_test_inference_performed": false,
+  "final_evaluator": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_outer_test_final_v1/run_once.py",
+  "evaluator_identity": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_outer_test_final_v1/evaluator_identity.json",
+  "next_step": "Execute run_once.py exactly once on GPU; do not alter source, spec, checkpoints, splits or normalizations."
+}

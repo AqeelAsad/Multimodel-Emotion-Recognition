@@ -1,0 +1,6 @@
+{
+  "torch": "2.2.2+cu121",
+  "numpy": "1.26.4",
+  "gpu_name": "NVIDIA GeForce RTX 4080",
+  "gpu_uuid": "GPU-e3e33b88-b7c6-71b9-a0bd-b7e4dc1337df"
+}

@@ -1,0 +1,149 @@
+{
+  "status": "unified_protocol_and_architecture_locked",
+  "script_version": 2,
+  "lock_version": 1,
+  "created": "2026-11-25T02:25:01.480800",
+  "research_question": "Under strict actor/session-independent evaluation, when and how does temporal facial information complement self-supervised speech representations, and are the gains accurate, calibrated and statistically reliable?",
+  "dataset_roles": {
+    "RAVDESS": {
+      "role": "primary controlled acted benchmark",
+      "n": 1440,
+      "classes": 8,
+      "folds": 5,
+      "split_unit": "actor",
+      "separate_validation_partition": true
+    },
+    "IEMOCAP": {
+      "role": "primary spontaneous conversational benchmark",
+      "n": 5523,
+      "classes": 4,
+      "class_mapping": "ANG, HAP+EXC, NEU, SAD",
+      "folds": 5,
+      "split_unit": "session",
+      "sessions_per_fold": {
+        "train": 3,
+        "validation": 1,
+        "test": 1
+      },
+      "separate_validation_partition": true
+    },
+    "CREMA-D": {
+      "role": "comparative external confirmation",
+      "primary_dataset": false,
+      "new_training_planned": false
+    }
+  },
+  "model": {
+    "name": "Reliability-Gated SSL Audio and Temporal AU Fusion",
+    "audio_branch": {
+      "encoder": "Verified WavLM or XLS-R self-supervised encoder with checkpoint identity recorded in every experiment",
+      "layer_aggregation": "learned convex weighting",
+      "pooling": "attentive mean and standard-deviation pooling",
+      "embedding_dimension": 256,
+      "padding_mask_required": true,
+      "auxiliary_classifier": true
+    },
+    "visual_branch": {
+      "primary_input": "OpenFace AU temporal sequence with timestamps, validity mask and face confidence",
+      "encoder": "masked temporal convolution plus compact Transformer",
+      "pooling": "masked attentive temporal pooling",
+      "embedding_dimension": 256,
+      "auxiliary_classifier": true,
+      "optional_ablation": "pretrained FER or AVF visual embeddings"
+    },
+    "reliability_gate_inputs": [
+      "valid-frame ratio",
+      "mean face confidence",
+      "AU missing-frame ratio",
+      "temporal visual coverage",
+      "audio prediction entropy",
+      "visual prediction entropy"
+    ],
+    "fusion": "reliability-gated residual audio-visual feature fusion",
+    "missing_visual_policy": "bypass visual encoder and use explicit audio-only route",
+    "partial_visual_policy": "invalid frames masked before temporal encoding and pooling",
+    "loss": {
+      "fused_cross_entropy": 1.0,
+      "audio_auxiliary_cross_entropy": 0.2,
+      "visual_auxiliary_cross_entropy": 0.2,
+      "label_smoothing": 0.05
+    }
+  },
+  "selection_and_testing": {
+    "checkpoint_selection": "highest validation UAR, then higher WA, then lower NLL",
+    "pilot_fold": 0,
+    "pilot_seed": 0,
+    "maximum_epochs": 30,
+    "patience": 6,
+    "minimum_validation_UAR_gain_pp": 0.5,
+    "final_seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_access_during_development": false,
+    "test_weight_search": false,
+    "post_test_model_selection": false,
+    "final_test_rule": "score each outer test once after configuration lock"
+  },
+  "metrics": {
+    "recognition": [
+      "WA",
+      "UAR",
+      "macro_F1",
+      "per-class recall"
+    ],
+    "calibration": [
+      "NLL",
+      "multiclass Brier",
+      "ECE-15"
+    ],
+    "statistical": [
+      "actor/speaker cluster bootstrap",
+      "paired exact McNemar test"
+    ]
+  },
+  "current_frozen_references": {
+    "RAVDESS_best": {
+      "WA_percent": 86.3194,
+      "UAR_percent": 86.263,
+      "macro_F1_percent": 85.8459
+    },
+    "IEMOCAP_audio": {
+      "WA_percent": 70.4689,
+      "UAR_percent": 71.9543,
+      "macro_F1_percent": 71.0314
+    },
+    "IEMOCAP_locked_AV": {
+      "WA_percent": 70.65,
+      "UAR_percent": 72.1291,
+      "macro_F1_percent": 71.0413
+    }
+  },
+  "claim_policy": {
+    "allowed": [
+      "strict actor/session-disjoint evaluation",
+      "competitive results under a stricter nested protocol",
+      "dataset-dependent visual complementarity",
+      "recognition and calibration gains may differ",
+      "CREMA-D as comparative external confirmation"
+    ],
+    "forbidden": [
+      "unconditional state-of-the-art claim",
+      "significant current IEMOCAP recognition improvement",
+      "test-optimized fusion weights",
+      "CREMA-D presented as a primary proposed dataset"
+    ]
+  },
+  "source_integrity": {
+    "full_audit": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/protocol_matching_audit_v1/full_protocol_audit.json",
+    "full_audit_sha256": "898978b103cd2768c205a89ae01918acb58afd57272f00c3c6367539c100a5e6",
+    "audit_summary": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/protocol_matching_audit_v1/copy_summary.txt",
+    "audit_summary_sha256": "c9c83e1e386d1a4bc7ce972d3d4c642a9a67f2e018337864a323512c053d372f",
+    "evidence_manifest": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/AV_EMOTION_EVIDENCE_ARCHIVE_V1/20261125_020155/evidence_manifest.tsv",
+    "evidence_manifest_sha256": "5914c8ecacc0ac08e3771678a62e2f1dd4f6e2e4f563cf3e0926d063c82b4419"
+  },
+  "training_started_by_this_step": false,
+  "test_predictions_read_by_this_step": false,
+  "next_step": "Phase 2 data-only audit of RAVDESS and IEMOCAP AU arrays, masks, timestamps, confidence, missing visuals and ID alignment"
+}

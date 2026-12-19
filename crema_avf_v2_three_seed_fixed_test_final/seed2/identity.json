@@ -1,0 +1,47 @@
+{
+  "config": {
+    "fold": 0,
+    "seed": 2,
+    "epochs": 30,
+    "patience": 8,
+    "microbatch": 1,
+    "accumulation": 16,
+    "backbone_lr": 1e-05,
+    "new_parameter_lr": 0.0001,
+    "weight_decay": 0.05,
+    "auxiliary_audio_weight": 0.2,
+    "warmup_epochs": 5,
+    "minimum_lr_ratio": 0.1,
+    "gradient_clip": 5.0,
+    "precision": "BF16",
+    "layer_decay": 0.75,
+    "drop_path": 0.1,
+    "label_smoothing": 0.1,
+    "mixup_alpha": 0.8,
+    "mixup_probability": 0.8,
+    "random_crop_min_scale": 0.8,
+    "horizontal_flip_probability": 0.5,
+    "random_erasing_probability": 0.25,
+    "selection": "validation UAR, then WA, then lower NLL",
+    "windows": "cached aligned windows; train-only spatial augmentation",
+    "partial_video": "nearest valid sampled frame imputation",
+    "missing_video": "audio-only branch",
+    "audio_padding": "normalized raw-zero padding; no attention-mask claim",
+    "class_order": [
+      "ANG",
+      "DIS",
+      "FEA",
+      "HAP",
+      "NEU",
+      "SAD"
+    ],
+    "test_evaluation": false
+  },
+  "index_sha256": "ee5de348e23e0586da048ddcd56dde9064b11f8ba077aa2ac703610f38aa170b",
+  "checkpoint_sha256": "36dd8de778a480e1d067f8dc6f99ecb4abe458bfc40a86b86a455a334df662d3",
+  "source_sha256": {
+    "modeling_finetune_av.py": "dd029aa3460241af7aa824d573c6aaaf4673ea6bb514bc565bc30bf5a3257eee",
+    "modeling_attention_av.py": "12b417f71075423793594dd2e826b6259897c4cfb169c2a6b2d1e44ada62d332"
+  },
+  "training_script_sha256": "df961237d4b8cc3cfb13cd78f547220dbd90c4e5dea6fb33a0283fea448e61fb"
+}

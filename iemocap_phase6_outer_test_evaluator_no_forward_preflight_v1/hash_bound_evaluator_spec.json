@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "created": "2026-11-25T17:50:04.423569+08:00",
+  "pretest_lock_manifest": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_pretest_freeze_v1/pretest_lock_manifest.json",
+  "pretest_lock_manifest_sha256": "304c197d9f8abed1492f8a6afc6f320bc6b48ddc1c79a4475d232ac14bd53219",
+  "feature_files": {
+    "audio_mid.npy": {
+      "path": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_audio_features_v1/audio_mid.npy",
+      "sha256": "6a4a841da8c524cfb00862acd82e06f81ef30150667ddaf66bada869b03f4420"
+    },
+    "audio_late.npy": {
+      "path": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_audio_features_v1/audio_late.npy",
+      "sha256": "2e8916d8e94ee9616e9fe3d0f155d962e8457a1c66edcffe341d30719419511e"
+    },
+    "audio_mask.npy": {
+      "path": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_audio_features_v1/audio_mask.npy",
+      "sha256": "5e10aa6ec333adc5e3243b3a6aa33d772566156194a5c5845ffa05c2dd1ea232"
+    }
+  },
+  "class_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "population": 5523,
+  "records": [
+    {
+      "seed": 0,
+      "fold": 0,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase3_audio_pilot_v1/best.pt",
+      "checkpoint_sha256": "7bbc98956af109cfed2f4d5ac1cd2176ace3da8a3fbb504023832114024af543",
+      "checkpoint_epoch": 8,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase3_audio_pilot_v1_runner/train.py",
+      "training_script_sha256": "b8ed7d0f602abeb10a9d180b85b8fcb1b1f6bdb435ce7aea9eccab3167483111",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase3_audio_feature_gate_v1/fold0_train_only_normalization.npz",
+      "normalization_sha256": "24408708d995b1cd2fce8b9254de1b84f2625680e4f016ea8517c410f1f9f386",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_0.npz",
+      "split_sha256": "f947f39cb92274ea210a036d91c437d49892d75f6e60ade4aca310de6079502f",
+      "train_n": 3421,
+      "validation_n": 1019,
+      "test_n": 1083,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 0,
+      "fold": 1,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed0_v1/best.pt",
+      "checkpoint_sha256": "569ef804cfbbce51a46d0cff85ef1ce46b1a338e8c64744c9caa939ed8732228",
+      "checkpoint_epoch": 6,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed0_v1_runner/train.py",
+      "training_script_sha256": "ff673563a52fb613186eb7b5d4d05660c6745e565765d3bee5e998828aacae91",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold1_train_only_normalization.npz",
+      "normalization_sha256": "185cd494b5026a33b45d243488bdf47ce9e538b6047982ce8d37b29ffb9626d0",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_1.npz",
+      "split_sha256": "3757d062eae1131249129987f95a9b67ab58a3425f80216b03f2eef4a47ec3fd",
+      "train_n": 3355,
+      "validation_n": 1149,
+      "test_n": 1019,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 0,
+      "fold": 2,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed0_v1/best.pt",
+      "checkpoint_sha256": "9a20fb51c1829d438b60c026d6dc36c96966164a0d8bef9803d21e2dbc7f31fc",
+      "checkpoint_epoch": 18,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed0_v1_runner/train.py",
+      "training_script_sha256": "b48f8c2ca65969897744adcc40e1ebfff3890bd45653fa299d21b1a3972766cd",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold2_train_only_normalization.npz",
+      "normalization_sha256": "eb80bb29857abada60a4e593017e74111a2272139e8da494a2f9ac84b9478945",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_2.npz",
+      "split_sha256": "14eb9e97779301561e2a036b269829903b93c3fdb86d972cc418f9c43dd991c8",
+      "train_n": 3343,
+      "validation_n": 1031,
+      "test_n": 1149,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 0,
+      "fold": 3,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed0_v1/best.pt",
+      "checkpoint_sha256": "cbdd5c4ce3854d14678741a2f98a8379d9108b705937dea58745c19cde978205",
+      "checkpoint_epoch": 5,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed0_v1_runner/train.py",
+      "training_script_sha256": "472fa4799bbbdad19e8fa0203b0515cc0d6e6b6555f6e8bf56354a5a2951ab93",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold3_train_only_normalization.npz",
+      "normalization_sha256": "a6658d0bdfcb343dcab98c867efb491fd2b04b538acb8ee7add0e803116093ab",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_3.npz",
+      "split_sha256": "bb126d9ca0b769fd68f3b057a95a44a11b3057e806746a6269a7629933d5f049",
+      "train_n": 3251,
+      "validation_n": 1241,
+      "test_n": 1031,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 0,
+      "fold": 4,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed0_v1/best.pt",
+      "checkpoint_sha256": "ff37c7e2133ac90eb9c2dbd4d208cc8b0a245e0486fb320fa463a7538705769f",
+      "checkpoint_epoch": 9,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed0_v1_runner/train.py",
+      "training_script_sha256": "1c2e00f5aba29bb91fad9b001130a313a2fbb2067ebaa68d0fe99cc1b6f571f3",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold4_train_only_normalization.npz",
+      "normalization_sha256": "3735eaf7941d966a6b2fec00d266349325f71dff0dcd89b402bcdc5ff2d72659",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_4.npz",
+      "split_sha256": "d8b20152ac474604ecd0dd00d8ec970696350043bd2d224bc3a1877b57431170",
+      "train_n": 3199,
+      "validation_n": 1083,
+      "test_n": 1241,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 1,
+      "fold": 0,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold0_seed1_v1/best.pt",
+      "checkpoint_sha256": "644c1dba6fd7c22067c2cf0b656cc8073f4f47e1399d2cd7e4a0e75bd421821a",
+      "checkpoint_epoch": 12,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold0_seed1_v1_runner/train.py",
+      "training_script_sha256": "2e4fd9711e8771002e90b4f9498daa2d0a462843d9d240cb2d5a2d0e25cc2230",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase3_audio_feature_gate_v1/fold0_train_only_normalization.npz",
+      "normalization_sha256": "24408708d995b1cd2fce8b9254de1b84f2625680e4f016ea8517c410f1f9f386",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_0.npz",
+      "split_sha256": "f947f39cb92274ea210a036d91c437d49892d75f6e60ade4aca310de6079502f",
+      "train_n": 3421,
+      "validation_n": 1019,
+      "test_n": 1083,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 1,
+      "fold": 1,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed1_v1/best.pt",
+      "checkpoint_sha256": "7de2eb4c255a77f6b11d939097037f7467f46c574a06692b5870c8d8e28ba09d",
+      "checkpoint_epoch": 6,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed1_v1_runner/train.py",
+      "training_script_sha256": "1f6b715710c8f2b5b9db984d66ddb9b7b9cc9193e886fc8f05770ea9fec4bc2d",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold1_train_only_normalization.npz",
+      "normalization_sha256": "185cd494b5026a33b45d243488bdf47ce9e538b6047982ce8d37b29ffb9626d0",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_1.npz",
+      "split_sha256": "3757d062eae1131249129987f95a9b67ab58a3425f80216b03f2eef4a47ec3fd",
+      "train_n": 3355,
+      "validation_n": 1149,
+      "test_n": 1019,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 1,
+      "fold": 2,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed1_v1/best.pt",
+      "checkpoint_sha256": "6950d97e4c54a69a6c9eb0ea3157e11051cb9528ff45abb42ad3a8451652e0d9",
+      "checkpoint_epoch": 6,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed1_v1_runner/train.py",
+      "training_script_sha256": "3e26b46c118a790915e0efd4310a4cc7520988f90e9c7ce2bf8cd4444201ec7f",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold2_train_only_normalization.npz",
+      "normalization_sha256": "eb80bb29857abada60a4e593017e74111a2272139e8da494a2f9ac84b9478945",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_2.npz",
+      "split_sha256": "14eb9e97779301561e2a036b269829903b93c3fdb86d972cc418f9c43dd991c8",
+      "train_n": 3343,
+      "validation_n": 1031,
+      "test_n": 1149,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 1,
+      "fold": 3,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed1_v1/best.pt",
+      "checkpoint_sha256": "0a1777fc94bfb48219ba921b493475bf9dc6cb94f6ecd6f59c53ff8200b1d622",
+      "checkpoint_epoch": 8,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed1_v1_runner/train.py",
+      "training_script_sha256": "4bb985e05ad912410818cf894596a995dce71923248532551a2d85ef83fa7d7b",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold3_train_only_normalization.npz",
+      "normalization_sha256": "a6658d0bdfcb343dcab98c867efb491fd2b04b538acb8ee7add0e803116093ab",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_3.npz",
+      "split_sha256": "bb126d9ca0b769fd68f3b057a95a44a11b3057e806746a6269a7629933d5f049",
+      "train_n": 3251,
+      "validation_n": 1241,
+      "test_n": 1031,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 1,
+      "fold": 4,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed1_v1/best.pt",
+      "checkpoint_sha256": "cebbb0d9bd0b5601ca0819d325d53dcc0dabbb916069dd0083f3f2827d1e65f0",
+      "checkpoint_epoch": 8,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed1_v1_runner/train.py",
+      "training_script_sha256": "24235e0a257ff3f19f8811e1105ac2162c77da9f0315123f310c3119c099fe51",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold4_train_only_normalization.npz",
+      "normalization_sha256": "3735eaf7941d966a6b2fec00d266349325f71dff0dcd89b402bcdc5ff2d72659",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_4.npz",
+      "split_sha256": "d8b20152ac474604ecd0dd00d8ec970696350043bd2d224bc3a1877b57431170",
+      "train_n": 3199,
+      "validation_n": 1083,
+      "test_n": 1241,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 2,
+      "fold": 0,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold0_seed2_v1/best.pt",
+      "checkpoint_sha256": "b6f35bd5be87fc467d87138857f8ea43138baa1ad32435e47ce5c09b98b9bc40",
+      "checkpoint_epoch": 15,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold0_seed2_v1_runner/train.py",
+      "training_script_sha256": "7f95c55b012a8feaf7fa1f182c77b16c50f3f55836f1a485aad3c8d5a647ec14",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase3_audio_feature_gate_v1/fold0_train_only_normalization.npz",
+      "normalization_sha256": "24408708d995b1cd2fce8b9254de1b84f2625680e4f016ea8517c410f1f9f386",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_0.npz",
+      "split_sha256": "f947f39cb92274ea210a036d91c437d49892d75f6e60ade4aca310de6079502f",
+      "train_n": 3421,
+      "validation_n": 1019,
+      "test_n": 1083,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 2,
+      "fold": 1,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed2_v1/best.pt",
+      "checkpoint_sha256": "1cb973b5e9ae87667e0059caa9e39c45ab92665a62544011687c25b87716ab0f",
+      "checkpoint_epoch": 4,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold1_seed2_v1_runner/train.py",
+      "training_script_sha256": "a9cdb3875de496da572b436df81ba7a1edd729645e397ff1a454ab4d75dc519e",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold1_train_only_normalization.npz",
+      "normalization_sha256": "185cd494b5026a33b45d243488bdf47ce9e538b6047982ce8d37b29ffb9626d0",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_1.npz",
+      "split_sha256": "3757d062eae1131249129987f95a9b67ab58a3425f80216b03f2eef4a47ec3fd",
+      "train_n": 3355,
+      "validation_n": 1149,
+      "test_n": 1019,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 2,
+      "fold": 2,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed2_v1/best.pt",
+      "checkpoint_sha256": "eb9f57eac3d65be37d4a726e867986f445b24a334f6f87f336dc1fe8728bbca6",
+      "checkpoint_epoch": 11,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold2_seed2_v1_runner/train.py",
+      "training_script_sha256": "6dabce2ef35d6090d2dedd5706823eafc9b957abb41dfa092aec7f82eb0d5b1e",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold2_train_only_normalization.npz",
+      "normalization_sha256": "eb80bb29857abada60a4e593017e74111a2272139e8da494a2f9ac84b9478945",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_2.npz",
+      "split_sha256": "14eb9e97779301561e2a036b269829903b93c3fdb86d972cc418f9c43dd991c8",
+      "train_n": 3343,
+      "validation_n": 1031,
+      "test_n": 1149,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 2,
+      "fold": 3,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed2_v1/best.pt",
+      "checkpoint_sha256": "1985be90f858dddb7083431a743bc372032297cea81dc0ea389f3db3a3c05916",
+      "checkpoint_epoch": 9,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold3_seed2_v1_runner/train.py",
+      "training_script_sha256": "6569b6634dc097e9861984d8492d31da316cbe2f778ab6e8d23c87a62620a95a",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold3_train_only_normalization.npz",
+      "normalization_sha256": "a6658d0bdfcb343dcab98c867efb491fd2b04b538acb8ee7add0e803116093ab",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_3.npz",
+      "split_sha256": "bb126d9ca0b769fd68f3b057a95a44a11b3057e806746a6269a7629933d5f049",
+      "train_n": 3251,
+      "validation_n": 1241,
+      "test_n": 1031,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    },
+    {
+      "seed": 2,
+      "fold": 4,
+      "checkpoint": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed2_v1/best.pt",
+      "checkpoint_sha256": "00baff30bfdfde7643655f983199189ffff5875fc60130e169e7e14743c433ac",
+      "checkpoint_epoch": 22,
+      "training_script": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_fold4_seed2_v1_runner/train.py",
+      "training_script_sha256": "a80112f5b6004ab188057099a1841b8bf5ce88e793701085e28a2c183efc7fc0",
+      "normalization": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_audio_seed0_expansion_v1/fold4_train_only_normalization.npz",
+      "normalization_sha256": "3735eaf7941d966a6b2fec00d266349325f71dff0dcd89b402bcdc5ff2d72659",
+      "split": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_face_features_v5/fold_4.npz",
+      "split_sha256": "d8b20152ac474604ecd0dd00d8ec970696350043bd2d224bc3a1877b57431170",
+      "train_n": 3199,
+      "validation_n": 1083,
+      "test_n": 1241,
+      "strict_state_load": true,
+      "model_tensors": 79,
+      "classifier_shape": [
+        4,
+        256
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "hash_bound_outer_test_evaluator_no_forward_preflight_passed",
+  "dataset": "IEMOCAP",
+  "locked_checkpoints_verified": 15,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "folds": 5,
+  "population": 5523,
+  "feature_hashes_verified": true,
+  "split_hashes_verified": true,
+  "fold_local_normalizations_verified": true,
+  "strict_checkpoint_state_loads_passed": true,
+  "checkpoint_model_tensors": 79,
+  "classifier_output_classes": 4,
+  "every_utterance_in_outer_test_exactly_once": true,
+  "outer_test_indices_read_for_structure": true,
+  "outer_test_feature_values_read": false,
+  "model_instantiated_on_cpu": true,
+  "model_forward_performed": false,
+  "outer_test_probabilities_created": false,
+  "outer_test_inference_performed": false,
+  "evaluator_spec": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_outer_test_evaluator_no_forward_preflight_v1/hash_bound_evaluator_spec.json",
+  "evaluator_spec_sha256": "7de30e3b12b975da1a5a1ee95f60dbffdb3090cfd523ccdc9e2738cc256b4ef8",
+  "next_step": "Freeze the one-time GPU evaluator against this spec, inspect its no-forward source audit, then execute exactly one outer-test pass."
+}

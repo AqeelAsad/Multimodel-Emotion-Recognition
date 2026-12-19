@@ -1,0 +1,24 @@
+{
+  "script_sha256": "aa54a0046da99e019328e9e4fafb6b4890d08779ea64de85bf0de599a2cc0790",
+  "inputs": {
+    "audio_metadata.json": "57369d74a711e6f36f65042b2090b7fb7e38bf8d8905f6dbadbdefb26b7bc81a",
+    "input_config.json": "f460752c1579a45b20ec616cadf9e588e997022b4465f61f01df82cf68798a82",
+    "splits.json": "8bf283ef0ec04608035dd3414013657b31bf1c079f0f77d2d51459b0af3b68ed",
+    "summary.json": "e1becd6667ef9811257b5bd270a97c6412e07a5382ab447e1202fa4dc84bc951",
+    "manifest.csv": "a76c248dcdf89af10dc9e220e3b3116cbe5741affc3ec92dee99b2f808c57cf1"
+  },
+  "checkpoint": {
+    "config.json": "a3d8fe831aaf63d725b54a8ac36f3549cd4365c5086774b2c89cabbc6f9e129d",
+    "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf",
+    "pytorch_model.bin": "fdee460e529396ddb2f8c8e8ce0ad74cfb747b726bc6f612e666c7c1e1963c9d"
+  },
+  "torch": "2.2.2+cu121",
+  "device": "cuda:0",
+  "audio": "Frozen WavLM final hidden states; full-clip mean and population std",
+  "visual": "35 valid-frame AU means and population stds",
+  "seed": 0,
+  "max_epochs": 60,
+  "patience": 12,
+  "selection": "Validation UAR, then WA; retain earlier epoch for exact ties",
+  "test_scoring": false
+}

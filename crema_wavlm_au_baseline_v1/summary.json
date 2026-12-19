@@ -1,0 +1,248 @@
+{
+  "fold_mean_validation": {
+    "audio": {
+      "WA": 0.734397541050662,
+      "UAR": 0.7364101399933844,
+      "macro_F1": 0.7356327411337916
+    },
+    "av": {
+      "WA": 0.8072248152910904,
+      "UAR": 0.8084071227346907,
+      "macro_F1": 0.8083965564801678
+    }
+  },
+  "av_minus_audio_percentage_points": {
+    "WA": 7.282727424042834,
+    "UAR": 7.199698274130628,
+    "macro_F1": 7.276381534637622
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "mode": "audio",
+      "best_epoch": 18,
+      "validation": {
+        "WA": 0.7556160653505786,
+        "UAR": 0.7572575740651103,
+        "macro_F1": 0.7565540814190616,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          214,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "8b2772733ad7212678d0b535846b10e1833c057b50f8fb6f5afab7d4c7f79151",
+        "validation_predictions.npz": "4ca4130609de718bcf767b29ef1be06cf793e1eef5679bba36e986eb4636fa53"
+      }
+    },
+    {
+      "fold": 0,
+      "mode": "av",
+      "best_epoch": 31,
+      "validation": {
+        "WA": 0.808713410483322,
+        "UAR": 0.809968847352025,
+        "macro_F1": 0.809342307262429,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          214,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "7563f63ae556631c40d46ac218a5236457844d0e70907da279a89c4da89a1e8b",
+        "validation_predictions.npz": "4c03bd069b1080f92dbc5411df85ed23cae52b8611e6ff19d36336fcc5c8011b"
+      }
+    },
+    {
+      "fold": 1,
+      "mode": "audio",
+      "best_epoch": 11,
+      "validation": {
+        "WA": 0.7027210884353742,
+        "UAR": 0.7039346490008956,
+        "macro_F1": 0.7036852811338125,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          215,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "25d97390b2ded1eb70793f961e75d1f51bf65f898023daf90574d80356090af1",
+        "validation_predictions.npz": "e2a9984ae896426be3a60baf5fb1a27a7586ef423f69815f44b76f5c8d1f84a0"
+      }
+    },
+    {
+      "fold": 1,
+      "mode": "av",
+      "best_epoch": 14,
+      "validation": {
+        "WA": 0.7857142857142857,
+        "UAR": 0.7869452422866674,
+        "macro_F1": 0.7874685310576649,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          215,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "d4c8b8d3a70195cb4fd9c092bb38bd31f4c40060b10b3e510b9d12da32208fd6",
+        "validation_predictions.npz": "0b14f98a3724493f30c1a6ce9316ab4b0353c2cb36e954c3348e20242d6daa83"
+      }
+    },
+    {
+      "fold": 2,
+      "mode": "audio",
+      "best_epoch": 12,
+      "validation": {
+        "WA": 0.7038801906058543,
+        "UAR": 0.7059891276017426,
+        "macro_F1": 0.7033363051919093,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          214,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "5a8891227b68d1030ab31f74bc32c59c1736ee4609bd2f54aee37266baa69769",
+        "validation_predictions.npz": "d18d3739caed968015487e304e1cced4ea95f84ef50dd646a99736aea4445cd2"
+      }
+    },
+    {
+      "fold": 2,
+      "mode": "av",
+      "best_epoch": 8,
+      "validation": {
+        "WA": 0.7889720898570456,
+        "UAR": 0.788990455622991,
+        "macro_F1": 0.7891672482218292,
+        "support": [
+          251,
+          251,
+          251,
+          251,
+          214,
+          251
+        ]
+      },
+      "files": {
+        "best.pt": "f91acf5248e5a3ea16dd63272e7831d00ce66b6484afd21a439ea79dcddec1a1",
+        "validation_predictions.npz": "adeb6e4d3915cb99ad3a5b068ebffbe18e9548ea427aaeb45089bd8952a644df"
+      }
+    },
+    {
+      "fold": 3,
+      "mode": "audio",
+      "best_epoch": 16,
+      "validation": {
+        "WA": 0.7588075880758808,
+        "UAR": 0.7606922398589065,
+        "macro_F1": 0.7610168180031082,
+        "support": [
+          252,
+          252,
+          252,
+          252,
+          216,
+          252
+        ]
+      },
+      "files": {
+        "best.pt": "f8e6e68f648efea5924a9281ea5f72f57c4786ad256970d6d92a4dd4f398e0b0",
+        "validation_predictions.npz": "f0682da45c50a82675847b9ea388d6ed98f7ce01437e88d794b59132c58adf86"
+      }
+    },
+    {
+      "fold": 3,
+      "mode": "av",
+      "best_epoch": 10,
+      "validation": {
+        "WA": 0.8285907859078591,
+        "UAR": 0.8295855379188714,
+        "macro_F1": 0.831243538204753,
+        "support": [
+          252,
+          252,
+          252,
+          252,
+          216,
+          252
+        ]
+      },
+      "files": {
+        "best.pt": "7724684046ffdc14a6c24f219ed7f0e2859615e9ebacc4ff89924e5910c4da5b",
+        "validation_predictions.npz": "5bc66c884c855d09d978adfdbbc101a362e4b12eabd8a0107fd8d09990ab160d"
+      }
+    },
+    {
+      "fold": 4,
+      "mode": "audio",
+      "best_epoch": 17,
+      "validation": {
+        "WA": 0.7509627727856226,
+        "UAR": 0.7541771094402673,
+        "macro_F1": 0.7535712199210667,
+        "support": [
+          266,
+          266,
+          266,
+          266,
+          228,
+          266
+        ]
+      },
+      "files": {
+        "best.pt": "5ec49979ac5e499d2d292df5d95510d39cf45a34cb4a2be2551747a8dbe738e6",
+        "validation_predictions.npz": "696512e7187fc620b3a786094fe5a0f055f9b954e567dc7785a1ebdc7a5dfad2"
+      }
+    },
+    {
+      "fold": 4,
+      "mode": "av",
+      "best_epoch": 18,
+      "validation": {
+        "WA": 0.8241335044929397,
+        "UAR": 0.8265455304928988,
+        "macro_F1": 0.8247611576541635,
+        "support": [
+          266,
+          266,
+          266,
+          266,
+          228,
+          266
+        ]
+      },
+      "files": {
+        "best.pt": "242893fc5531e0517c711f012f872d84beec8c7169e267d745a4d5d1c4c9999a",
+        "validation_predictions.npz": "1f9dacbfce0bd1ec5424cf1d9aeda05abac839a5b106ada9ed6c5f046b1f074d"
+      }
+    }
+  ],
+  "test_scoring_performed": false,
+  "limitations": [
+    "Frozen pooled-feature baseline, not WavLM fine-tuning.",
+    "Validation is also used for epoch selection.",
+    "Custom actor-disjoint protocol; not a verified published split.",
+    "Audio-video synchronization is not certified."
+  ]
+}

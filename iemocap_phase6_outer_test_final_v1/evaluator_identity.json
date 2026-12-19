@@ -1,0 +1,10 @@
+{
+  "status": "no_forward_source_audit_passed",
+  "evaluator_spec": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_outer_test_evaluator_no_forward_preflight_v1/hash_bound_evaluator_spec.json",
+  "evaluator_spec_sha256": "7de30e3b12b975da1a5a1ee95f60dbffdb3090cfd523ccdc9e2738cc256b4ef8",
+  "run_once": "/data_sata/Asad/Papers Work/AV_Emotion_Paper1/iemocap_phase6_outer_test_final_v1/run_once.py",
+  "run_once_sha256": "dff332501c15e9c256c1192f5cbb9c4a974e717ccee75d64b42c9fc8b3b6618c",
+  "source_audit_passed": true,
+  "outer_test_inference_performed": false,
+  "source_audit_time": "2026-11-25T17:55:14.573676+08:00"
+}

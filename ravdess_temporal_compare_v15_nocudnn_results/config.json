@@ -1,0 +1,42 @@
+{
+  "cudnn_enabled": false,
+  "sources": {
+    "component.py": "bb846d6335024a107ff173776d79773e6ae80c8787ee4267cbbb33dfd7d1f8fc",
+    "iemocap_poolface_v3_base.py": "9435c40c13a92428cb2de57e22460c40c3453c4819e271c200dd4664c08d0a89",
+    "runner.py": "22839c7cd3c992d6370ea7c5ff8586962730a878d1ee94596a8a654586c4a327",
+    "smoke.py": "0c87e615cfa2ec6594270704ed13144ebe3f9b22eb3ab106f0c869adb9ee84e2",
+    "train.py": "d6f5dda4b2c3855f4de10f770f0fcf3578ec36674e6635ffd5b2c3e6dd9b03f6",
+    "train8.py": "2477ed0bcc60860a34f23e9bbb5e83f6ee64d2319221caabb5b1432ea488bb36",
+    "train_iemocap_poolface_v3.py": "e602fd0ac49f0a488c7f491afdd28cc89e6ef196ff20969d1962a39f684a6260"
+  },
+  "input_hashes": {
+    "ravdess_folds_8class.csv": "f0e455db2153ad1e3f0a9961d63328a213ca1509490bf0fb80fdc88a682b2575",
+    "labels.npy": "7f9ae36c24030af61eb19ad7d65f6dd46fb3385fd0af59b4317a4a6e1d866f5e",
+    "audio_mid.npy": "d5fc773fd3b3f3ccee91cc5c0fd13a324f1cd9ca28e05bd48aca181296a2cbd3",
+    "audio_late.npy": "888ca6194fc1876af5c18904008230b7e236fd6bacce9087c03eb2d31a853593",
+    "audio_mask.npy": "28f561ce0da0ca5100706a1b6cc8e5e5ae9a4693b3bea559400d867d7271ca01",
+    "face_seq_frozen_backup.npy": "b340d2834ab553eabc831f260025930ba957c13c82658619cd4337248985300a"
+  },
+  "splits_sha256": "b46c4dbc0a8281173d7fb6332fcbb027c0c893757750ada8dfa50acf5f7b8121",
+  "settings": {
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.0003
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "full",
+    "no_conv"
+  ],
+  "parameter_counts": {
+    "full": 527846,
+    "no_conv": 444512
+  },
+  "loss": "Train-only inverse-frequency 8-class CE fused + .2 audio + .2 undropped face; face dropout.2; AdamWwd.001 clip5",
+  "protocol": "Historical actor-disjoint fold_lj; legacy frozen caches; no feature re-extraction"
+}
