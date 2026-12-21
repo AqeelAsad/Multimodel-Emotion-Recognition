@@ -26,6 +26,6 @@ Comparison of the inventory's reported hashes with saved experiment records foun
 - CREMA-D AVF: 15 of 15 match the three fixed-test summaries.
 - CREMA-D WavLM+AU: 15 have locally reported hashes, with no independent reference hash found in the selected saved records.
 
-See [checkpoint_manifest.json](checkpoint_manifest.json) and [reference_comparison.json](reference_comparison.json). These comparisons check the supplied manifest against recorded hashes. The checkpoint binaries and Drive ZIP were not independently rehashed here. The weights are not included in Git. Obtain access to the private external archive separately.
+See [checkpoint_manifest.json](checkpoint_manifest.json) and [reference_comparison.json](reference_comparison.json). These comparisons check the supplied manifest against recorded hashes. The user ran a local binary verification across the six TAR archives. [checkpoint_binary_verification.json](checkpoint_binary_verification.json) reports 75 of 75 matching sizes and SHA-256 hashes. The report was cross-checked against the repository inventory. The TAR files and Drive ZIP were not independently rehashed by the repository reviewer. The weights are not included in Git. Obtain access to the private external archive separately.
 
 Before sharing weights, check redistribution terms and obtain the necessary permissions. The SHA-256 integrity hashes are independent of Git's object hash algorithm.
