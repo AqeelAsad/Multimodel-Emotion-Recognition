@@ -17,6 +17,15 @@ The local export log reports 75 checkpoint files packed into six archives. The w
 
 ## Verification status
 
-The archive metadata and local export log have been checked. Drive could not preview the large ZIP, so the internal files and individual hashes have not yet been independently verified. Obtain checkpoint_manifest.json from the export folder and compare its SHA-256 values with the frozen experiment records before marking the export verified. The manifest's SHA-256 checks are independent of the repository's Git object hash algorithm.
+The uploaded inventory contains 75 unique paths and valid SHA-256 strings. Its reported checkpoint sizes total 10,569,595,791 bytes before archive overhead or compression.
 
-The IEMOCAP export includes the phase 3 audio pilot checkpoint for fold 0 seed 0 and phase 6 checkpoints for the remaining entries. Verify the selected files against the locked evaluator specification. For RAVDESS, distinguish the full model from the no-convolution ablation. For CREMA-D, compare the AVF checkpoints with the saved run summaries. Check redistribution permissions before sharing weights or making this repository public.
+Comparison of the inventory's reported hashes with saved experiment records found:
+
+- IEMOCAP: 15 of 15 match the hash-bound evaluator specification. Fold 0 seed 0 uses the phase 3 audio pilot.
+- RAVDESS: 30 of 30 match the full and no-convolution runs in the V15 summary.
+- CREMA-D AVF: 15 of 15 match the three fixed-test summaries.
+- CREMA-D WavLM+AU: 15 have locally reported hashes, with no independent reference hash found in the selected saved records.
+
+See [checkpoint_manifest.json](checkpoint_manifest.json) and [reference_comparison.json](reference_comparison.json). These comparisons check the supplied manifest against recorded hashes. The checkpoint binaries and Drive ZIP were not independently rehashed here. The weights are not included in Git. Obtain access to the private external archive separately.
+
+Before sharing weights, check redistribution terms and obtain the necessary permissions. The SHA-256 integrity hashes are independent of Git's object hash algorithm.
