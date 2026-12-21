@@ -1,0 +1,377 @@
+[
+  {
+    "path": "iemocap_phase3_audio_pilot_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold1_seed0_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold2_seed0_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold3_seed0_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold4_seed0_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold0_seed1_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold1_seed1_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold2_seed1_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold3_seed1_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold4_seed1_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold0_seed2_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold1_seed2_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold2_seed2_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold3_seed2_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "iemocap_phase6_audio_fold4_seed2_v1/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed0/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed1/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed2/last.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_fold0_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_fold1_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_fold2_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_fold3_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_fold4_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed1_fold0_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed1_fold1_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed1_fold2_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed1_fold3_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed1_fold4_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed2_fold0_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed2_fold1_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed2_fold2_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed2_fold3_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_avf_official_recipe_seed2_fold4_v2/best.pt",
+    "status": "match",
+    "reported": true
+  },
+  {
+    "path": "crema_wavlm_au_baseline_v1/fold_0/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_baseline_v1/fold_1/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_baseline_v1/fold_2/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_baseline_v1/fold_3/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_baseline_v1/fold_4/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed1_v1/fold_0/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed1_v1/fold_1/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed1_v1/fold_2/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed1_v1/fold_3/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed1_v1/fold_4/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed2_v1/fold_0/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed2_v1/fold_1/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed2_v1/fold_2/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed2_v1/fold_3/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  },
+  {
+    "path": "crema_wavlm_au_seed2_v1/fold_4/av/best.pt",
+    "status": "no_reference",
+    "reported": false
+  }
+]
