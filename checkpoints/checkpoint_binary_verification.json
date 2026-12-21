@@ -1,0 +1,458 @@
+{
+  "expected": 75,
+  "found": 75,
+  "all_match": true,
+  "errors": [],
+  "files": {
+    "crema_avf_official_recipe_fold0_v2/best.pt": {
+      "archive": "CREMA_AV_seed0.tar",
+      "sha256": "1c072230dfe99b10e752b49826c057cd9438bcfeb0ae13fd0e538bc6f84e9640",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_fold1_v2/best.pt": {
+      "archive": "CREMA_AV_seed0.tar",
+      "sha256": "a1e43abaa9a076bc7ce9cea2b3cefda6ab761cd5e13bec0b243a9111218264e3",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_fold2_v2/best.pt": {
+      "archive": "CREMA_AV_seed0.tar",
+      "sha256": "c375d765337aa5f304e81dceab9bca7b7cf00e9a3e0f98e00480859b4bedf628",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_fold3_v2/best.pt": {
+      "archive": "CREMA_AV_seed0.tar",
+      "sha256": "1cb46242283662da175e6bd0f2ff657a36208bba04338800cb68c2c2fb214c55",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_fold4_v2/best.pt": {
+      "archive": "CREMA_AV_seed0.tar",
+      "sha256": "ec9a9bc5f1d8d19993b6b8de2f90b8fe74a3bd45efb4c8815db3ee1b4d580565",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed1_fold0_v2/best.pt": {
+      "archive": "CREMA_AV_seed1.tar",
+      "sha256": "a2e81c9fb62a992c223f40ce3f9c2cffbb1127b7d5306e26839c0280057c4acc",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed1_fold1_v2/best.pt": {
+      "archive": "CREMA_AV_seed1.tar",
+      "sha256": "ddf5105d3fa48c122e3ab206d4ed0601b625095382032b875b6fe13ba0e109a9",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed1_fold2_v2/best.pt": {
+      "archive": "CREMA_AV_seed1.tar",
+      "sha256": "b0b94d8880583f7ee3fdecc5f2a1be36fc04a06c6cbe1226cda34fa8eb4a9568",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed1_fold3_v2/best.pt": {
+      "archive": "CREMA_AV_seed1.tar",
+      "sha256": "3ccf1ec98286de18e9738798dacd21bc7e0f2cb303ba393e76d140466af350e3",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed1_fold4_v2/best.pt": {
+      "archive": "CREMA_AV_seed1.tar",
+      "sha256": "3b66fe32690799cfabfd17f5478853e3e970da8ec0c9b45ab0904b5b55bdc9d4",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed2_fold0_v2/best.pt": {
+      "archive": "CREMA_AV_seed2.tar",
+      "sha256": "9296e35b12d3f10cb4dd471c6bfe127abe774c5a7b468eb08f81b91107dc896e",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed2_fold1_v2/best.pt": {
+      "archive": "CREMA_AV_seed2.tar",
+      "sha256": "6246f324e95f8420a79d915296b79f50cad0700a5554157ecae8ab5198cf4c18",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed2_fold2_v2/best.pt": {
+      "archive": "CREMA_AV_seed2.tar",
+      "sha256": "962343a119ab9211dcecbb2d9425df1e1a56a8a7aacc633722b6f7f71a5e7820",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed2_fold3_v2/best.pt": {
+      "archive": "CREMA_AV_seed2.tar",
+      "sha256": "87cb64f018d99a1b2ceaf8d3fad7305bd13f89241b8829c6012db10b5cd19835",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_avf_official_recipe_seed2_fold4_v2/best.pt": {
+      "archive": "CREMA_AV_seed2.tar",
+      "sha256": "4bce52f6cdbced2405d6c7bbcdabac824dec498e4391d7ea3e77fb4423c3a58f",
+      "bytes": 676917080,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_baseline_v1/fold_0/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "7563f63ae556631c40d46ac218a5236457844d0e70907da279a89c4da89a1e8b",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_baseline_v1/fold_1/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "d4c8b8d3a70195cb4fd9c092bb38bd31f4c40060b10b3e510b9d12da32208fd6",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_baseline_v1/fold_2/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "f91acf5248e5a3ea16dd63272e7831d00ce66b6484afd21a439ea79dcddec1a1",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_baseline_v1/fold_3/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "7724684046ffdc14a6c24f219ed7f0e2859615e9ebacc4ff89924e5910c4da5b",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_baseline_v1/fold_4/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "242893fc5531e0517c711f012f872d84beec8c7169e267d745a4d5d1c4c9999a",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed1_v1/fold_0/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "4ad96a98909b85e3fd2710fcc434853f390e0d10baecf128eae5376c119377c3",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed1_v1/fold_1/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "43d9adbbb609de689e857f7cf415cd2a4f4af4c96a453ac7cb929d75bef2ee84",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed1_v1/fold_2/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "d591c7c72a1b73d6dbf7e09770d1efcb2df5e3ccfed4c3e9224d56dd934ae52f",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed1_v1/fold_3/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "2bc0ee4951052ec3e08061967f9770d30d210ac845213575097539348e0b415f",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed1_v1/fold_4/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "c6810d783b0400cfa90b3cf474441adad6257c2e5eb043b775d4343bddb8aefa",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed2_v1/fold_0/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "36b8bec12b245b597611b75c101c3b8f5e9ddfeead1939a8c9caf409d1fe827d",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed2_v1/fold_1/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "58f1fc8e802cee00e32489bc716264594183fb5b2156fef9e4e8e37f3d0db00b",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed2_v1/fold_2/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "06b033389e6f9eaee77569e544170f9146adecf7fba619f815a70079e039b195",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed2_v1/fold_3/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "c8737cb2a56f3ec9eebcb3db94fe046a3506f3ab0b6f2de8e650dfb0bb379c2a",
+      "bytes": 1098304,
+      "matches_manifest": true
+    },
+    "crema_wavlm_au_seed2_v1/fold_4/av/best.pt": {
+      "archive": "CREMA_WavLM_AU.tar",
+      "sha256": "4a5fe80cda97a2a63ac5b2c38dc4eb14158e755716134ff86e2f5c86bbc70482",
+      "bytes": 1098240,
+      "matches_manifest": true
+    },
+    "iemocap_phase3_audio_pilot_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "7bbc98956af109cfed2f4d5ac1cd2176ace3da8a3fbb504023832114024af543",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold1_seed0_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "569ef804cfbbce51a46d0cff85ef1ce46b1a338e8c64744c9caa939ed8732228",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold2_seed0_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "9a20fb51c1829d438b60c026d6dc36c96966164a0d8bef9803d21e2dbc7f31fc",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold3_seed0_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "cbdd5c4ce3854d14678741a2f98a8379d9108b705937dea58745c19cde978205",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold4_seed0_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "ff37c7e2133ac90eb9c2dbd4d208cc8b0a245e0486fb320fa463a7538705769f",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold0_seed1_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "644c1dba6fd7c22067c2cf0b656cc8073f4f47e1399d2cd7e4a0e75bd421821a",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold1_seed1_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "7de2eb4c255a77f6b11d939097037f7467f46c574a06692b5870c8d8e28ba09d",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold2_seed1_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "6950d97e4c54a69a6c9eb0ea3157e11051cb9528ff45abb42ad3a8451652e0d9",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold3_seed1_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "0a1777fc94bfb48219ba921b493475bf9dc6cb94f6ecd6f59c53ff8200b1d622",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold4_seed1_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "cebbb0d9bd0b5601ca0819d325d53dcc0dabbb916069dd0083f3f2827d1e65f0",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold0_seed2_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "b6f35bd5be87fc467d87138857f8ea43138baa1ad32435e47ce5c09b98b9bc40",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold1_seed2_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "1cb973b5e9ae87667e0059caa9e39c45ab92665a62544011687c25b87716ab0f",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold2_seed2_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "eb9f57eac3d65be37d4a726e867986f445b24a334f6f87f336dc1fe8728bbca6",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold3_seed2_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "1985be90f858dddb7083431a743bc372032297cea81dc0ea389f3db3a3c05916",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "iemocap_phase6_audio_fold4_seed2_v1/best.pt": {
+      "archive": "IEMOCAP.tar",
+      "sha256": "00baff30bfdfde7643655f983199189ffff5875fc60130e169e7e14743c433ac",
+      "bytes": 10961961,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "e0ff15cec51db796a54111976c2f12ff25b25396b3314b34c87ac9b19585a1a4",
+      "bytes": 8498695,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "5fd29877c5105192297ff218446ed18427f3c60c6f4d2963e805c6e1065a3901",
+      "bytes": 8501511,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_0/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "8dec8e845cd0929787cfd7f5917dacbb442de49eab31b081c217f6d9f39d63c5",
+      "bytes": 8503367,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "0fa445ecb587949f9ea61b4a6104d6f8c5157bcba0720f3880d23d4bf1e20fe4",
+      "bytes": 8496903,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "54e99c263299e279a0295e253beabff09496bfec496625a0ad50b1c34b0ea1d2",
+      "bytes": 8499655,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_1/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "c4f987c1d93065877c735443a903d1fd18fa4224a7db8095a939146058a43899",
+      "bytes": 8496391,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "45e93ebbce7e927f9ff070945313a522532790ac07315fb1224bb02c08999246",
+      "bytes": 8497351,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "07279e398d8c4cbcafe895a78c3a7e7794fd88be84c65a4a37bf6df60518f8f0",
+      "bytes": 8496903,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_2/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "b582d469f58fee9ab5f612d8374d2dc8b062f112b3412cc26b0e16ddf75190c2",
+      "bytes": 8498247,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "82b550458e4634beb94b3874b565c4458396c1066242ffe24bd0fcb6180c1c37",
+      "bytes": 8496391,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "01beb6c6584ff7aa01cea1378f62be07ae362cf6e7806ae420adae2ed7fda9b3",
+      "bytes": 8502407,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_3/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "bc9eb04b34ab56415cf2e913407dcfc2a51e574f27f6874651ef61c9d68af238",
+      "bytes": 8502855,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "a843847fe6a53f1b7e5cdfc9df03979f2685e588163fe9ae6db8f465affd4bb8",
+      "bytes": 8501063,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "d16b7f9c47759447f5ede8530eab3d799b66900aa7935eeec4c12c010bfaf969",
+      "bytes": 8499207,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/full/fold_4/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "4cb21ea6fbacc885ae92cdb3f368ae249c35f54d8853ffd12a40b5d97e3cd7e0",
+      "bytes": 8502855,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "bf322153e5202acfabacc4a483d80c2a510d0d39abc8650fb24c6fa5c4dc5df6",
+      "bytes": 7162553,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "e561772e7173fcf8eae7a865b56c08de2e125dc4d296ec6b1c8d27a749c8aee3",
+      "bytes": 7166265,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_0/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "af76e2b086b7a3f92b18e6867b7978be614d21168f99dd7f0e7b0ad3c8b9e4e4",
+      "bytes": 7162553,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "81e76f3ca30f661557311f6af7b8f5880912a1bba69231a09b5f0e2f66637091",
+      "bytes": 7164409,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "fb5697f3569d90745e07dc5f11e2c5a7f13071163b7afc251f70718590c9319e",
+      "bytes": 7161209,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_1/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "d30ebc22db9f85a63a5937ba025bab8bf6cee9d680e29260af80c64a06f17bd4",
+      "bytes": 7160249,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "a7a12cdecb63b6ecd39acf84ec9c8d78c0ddc1f7ef891c604f9d9692c026cbe2",
+      "bytes": 7160761,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "5f5a4ebf351fde31555be208b25b88fc2e2762f3b862a9c0c4195adc16367725",
+      "bytes": 7159801,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_2/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "7628f69e0cc48e944302956fa9b5c47ec11ea0432aa6b1403f5bab6044f11748",
+      "bytes": 7160249,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "99a7da62ba9e7a81ef4d180639c9e700cc4dbd8130b3b14dc8a951481e4958d6",
+      "bytes": 7164857,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "d910712fc055048061def204102d01afdc833af60917010f0b2cbe2a2cc36316",
+      "bytes": 7164409,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_3/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "2c1d2dc4b384712f696f9c109d89b6c1a8302b375806e8fc54aac3666cf9454a",
+      "bytes": 7164409,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed0/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "81f5ac1f39d88cb3accd25054bb04ceaf280cee12dbe9de7b469db0f9b1d9daf",
+      "bytes": 7164857,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed1/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "31b7d7c29ccdb69cc48a1c1fe98f9e170ec4958de2edfd8504e013074f2737b9",
+      "bytes": 7161657,
+      "matches_manifest": true
+    },
+    "ravdess_temporal_compare_v15_nocudnn_results/no_conv/fold_4/av_seed2/last.pt": {
+      "archive": "RAVDESS.tar",
+      "sha256": "d2d98babc4b5302d203c565c4cf32f24b602c01768cd7d8e589cc73aabde6f59",
+      "bytes": 7163961,
+      "matches_manifest": true
+    }
+  }
+}
